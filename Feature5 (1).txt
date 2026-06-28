@@ -1,0 +1,69 @@
+<mxGraphModel dx="1200" dy="1200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="1100" math="0" shadow="0">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+    
+    <mxCell id="story" value="História:&#10;Eu, como responsável pelo gerenciamento do ponto de controle,&#10;quero um algoritmo de identificação da quantidade de robôs em pontos de encontro&#10;para evitar atrasos em pontos de controle" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+      <mxGeometry x="20" y="420" width="280" height="120" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="rule1" value="Regra 1:&#10;QUANDO o robô retornar o recurso a um ponto de controle,&#10;ENTÃO o sistema deve identificar a quantidade de robôs no ponto de encontro" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+      <mxGeometry x="380" y="160" width="300" height="100" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="rule2" value="Regra 2:&#10;QUANDO o sistema identificar a quantidade de robôs e atribuir a tarefa restante a outro robô,&#10;ENTÃO este robô deve saber onde o recurso está posicionado" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+      <mxGeometry x="380" y="700" width="300" height="100" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="e_s_r1" edge="1" parent="1" source="story" target="rule1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_s_r2" edge="1" parent="1" source="story" target="rule2">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="ex1_1" value="Exemplo 1.1: Identificação de robôs disponíveis no local&#10;&#10;Dado que a bateria do robô designado atinge trinta por cento na fase de entrega&#10;E o robô retorna o recurso a um ponto de controle&#10;Quando o sistema executa o algoritmo de identificação da quantidade de robôs&#10;Então o sistema identifica outro robô no ponto de encontro&#10;E o recurso não fica esperando o deslocamento de um robô de outro ponto" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+      <mxGeometry x="760" y="20" width="460" height="130" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="ex1_2" value="Exemplo 1.2: Ausência de robôs no local e espera&#10;&#10;Dado que a bateria do robô designado atinge trinta por cento na fase de entrega&#10;E o robô retorna o recurso a um ponto de controle&#10;Quando o sistema executa o algoritmo de identificação da quantidade de robôs&#10;Então o sistema identifica que a quantidade de robôs no ponto de encontro é zero&#10;E o recurso fica esperando o deslocamento de um robô de outro ponto" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+      <mxGeometry x="760" y="170" width="460" height="130" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="q1" value="Questão 1:&#10;QUANDO o recurso ficar esperando o deslocamento de um robô de outro ponto, ENTÃO um alerta deve ser acionado para o gerente do setor?" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+      <mxGeometry x="760" y="320" width="460" height="80" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="e_r1_x1" edge="1" parent="1" source="rule1" target="ex1_1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_r1_x2" edge="1" parent="1" source="rule1" target="ex1_2">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_r1_q1" edge="1" parent="1" source="rule1" target="q1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="ex2_1" value="Exemplo 2.1: Atribuição de tarefa com posição do recurso&#10;&#10;Dado que o sistema identifica a quantidade de robôs em pontos de encontro&#10;E o sistema encontra outro robô disponível&#10;Quando o sistema atribui a tarefa restante a outro robô&#10;Então o sistema informa onde o recurso está posicionado&#10;E a fase de entrega continua sem atrasos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+      <mxGeometry x="760" y="560" width="460" height="130" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="ex2_2" value="Exemplo 2.2: Falha ao retornar o recurso e informar a posição&#10;&#10;Dado que o sistema identifica a quantidade de robôs em pontos de encontro&#10;E o sistema atribui a tarefa restante a outro robô&#10;Quando ocorre falha ao retornar o recurso para o ponto de controle&#10;Então um alerta deve ser acionado&#10;E o relatório enviado ao gerente do setor" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+      <mxGeometry x="760" y="710" width="460" height="130" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="q2" value="Questão 2:&#10;QUANDO um alerta de falha for acionado e o relatório enviado, ENTÃO o algoritmo de identificação deve ser interrompido imediatamente?" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+      <mxGeometry x="760" y="860" width="460" height="80" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="e_r2_x1" edge="1" parent="1" source="rule2" target="ex2_1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_r2_x2" edge="1" parent="1" source="rule2" target="ex2_2">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_r2_q1" edge="1" parent="1" source="rule2" target="q2">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+  </root>
+</mxGraphModel>

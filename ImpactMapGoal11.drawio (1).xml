@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="Hxh5YcF27y2kJJ07rmcz">
+    <mxGraphModel dx="800" dy="476" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="8wAOzQffKVX3BvdqSiNJ-1" edge="1" parent="1" source="8wAOzQffKVX3BvdqSiNJ-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" target="8wAOzQffKVX3BvdqSiNJ-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="150" y="280" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8wAOzQffKVX3BvdqSiNJ-3" edge="1" parent="1" source="8wAOzQffKVX3BvdqSiNJ-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="8wAOzQffKVX3BvdqSiNJ-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8wAOzQffKVX3BvdqSiNJ-4" parent="1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" value="Funcionários" vertex="1">
+          <mxGeometry height="80" width="120" x="200" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="8wAOzQffKVX3BvdqSiNJ-5" edge="1" parent="1" source="8wAOzQffKVX3BvdqSiNJ-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="8wAOzQffKVX3BvdqSiNJ-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8wAOzQffKVX3BvdqSiNJ-6" parent="1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" value="Agilizar o tratamento de erros na ausência temporária do Gerente" vertex="1">
+          <mxGeometry height="80" width="120" x="390" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="8wAOzQffKVX3BvdqSiNJ-7" parent="1" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;" value="Aplicativo de celular que notifica funcionários sobre erros de robôs caso o gerente demore a responder" vertex="1">
+          <mxGeometry height="90" width="238.75" x="561.25" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="8wAOzQffKVX3BvdqSiNJ-10" edge="1" parent="1" source="8wAOzQffKVX3BvdqSiNJ-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="8wAOzQffKVX3BvdqSiNJ-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8wAOzQffKVX3BvdqSiNJ-11" parent="1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" value="Gerente de Setor" vertex="1">
+          <mxGeometry height="80" width="120" x="200" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="8wAOzQffKVX3BvdqSiNJ-12" edge="1" parent="1" source="8wAOzQffKVX3BvdqSiNJ-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="8wAOzQffKVX3BvdqSiNJ-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8wAOzQffKVX3BvdqSiNJ-14" parent="1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" value="Reconhecer erros recorrentes" vertex="1">
+          <mxGeometry height="80" width="120" x="360" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="8wAOzQffKVX3BvdqSiNJ-15" parent="1" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;" value="Relatório de logs com erros detalhados" vertex="1">
+          <mxGeometry height="90" width="180" x="590" as="geometry" />
+        </mxCell>
+        <mxCell id="8wAOzQffKVX3BvdqSiNJ-16" edge="1" parent="1" source="8wAOzQffKVX3BvdqSiNJ-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="8wAOzQffKVX3BvdqSiNJ-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8wAOzQffKVX3BvdqSiNJ-21" edge="1" parent="1" source="8wAOzQffKVX3BvdqSiNJ-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="8wAOzQffKVX3BvdqSiNJ-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8wAOzQffKVX3BvdqSiNJ-17" parent="1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" value="Evitar o retorno errôneo do robô para o ponto de controle na fase de entrega" vertex="1">
+          <mxGeometry height="80" width="120" x="10" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="8wAOzQffKVX3BvdqSiNJ-23" edge="1" parent="1" source="8wAOzQffKVX3BvdqSiNJ-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="8wAOzQffKVX3BvdqSiNJ-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8wAOzQffKVX3BvdqSiNJ-27" edge="1" parent="1" source="8wAOzQffKVX3BvdqSiNJ-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="8wAOzQffKVX3BvdqSiNJ-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8wAOzQffKVX3BvdqSiNJ-20" parent="1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" value="Gerenciamento do Ponto de controle" vertex="1">
+          <mxGeometry height="80" width="120" x="200" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="8wAOzQffKVX3BvdqSiNJ-25" edge="1" parent="1" source="8wAOzQffKVX3BvdqSiNJ-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="8wAOzQffKVX3BvdqSiNJ-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8wAOzQffKVX3BvdqSiNJ-22" parent="1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" value="Evitar problemas de falta de espaço em pontos de controle&amp;nbsp;" vertex="1">
+          <mxGeometry height="80" width="120" x="390" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="8wAOzQffKVX3BvdqSiNJ-24" parent="1" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;" value="Algoritmo de alocação dinânica de espaço em pontos de controle" vertex="1">
+          <mxGeometry height="90" width="260" x="561.25" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="8wAOzQffKVX3BvdqSiNJ-29" edge="1" parent="1" source="8wAOzQffKVX3BvdqSiNJ-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="8wAOzQffKVX3BvdqSiNJ-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8wAOzQffKVX3BvdqSiNJ-26" parent="1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" value="Evitar atrasos em pontos de controle" vertex="1">
+          <mxGeometry height="80" width="120" x="390" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="8wAOzQffKVX3BvdqSiNJ-28" parent="1" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;" value="Algoritmo de identificação da quantidade de robôs em pontos de encontro para que o recurso não fique esperando o deslocamento de um robô de outro ponto" vertex="1">
+          <mxGeometry height="90" width="398.75" x="551.25" y="490" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

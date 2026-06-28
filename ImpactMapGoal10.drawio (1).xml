@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="9-nZzWtWEkM-YWquE15l">
+    <mxGraphModel dx="772" dy="476" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ii_eowGZtbjhDJqmuRMI-23" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ii_eowGZtbjhDJqmuRMI-27">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="380" y="300" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ii_eowGZtbjhDJqmuRMI-26" edge="1" parent="1" source="ii_eowGZtbjhDJqmuRMI-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ii_eowGZtbjhDJqmuRMI-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lfF0NUV_qJrMuRaU3gO9-5" edge="1" parent="1" source="ii_eowGZtbjhDJqmuRMI-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ii_eowGZtbjhDJqmuRMI-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ii_eowGZtbjhDJqmuRMI-27" parent="1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" value="Gerente de Setor" vertex="1">
+          <mxGeometry height="80" width="120" x="450" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="ii_eowGZtbjhDJqmuRMI-28" edge="1" parent="1" source="ii_eowGZtbjhDJqmuRMI-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ii_eowGZtbjhDJqmuRMI-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ii_eowGZtbjhDJqmuRMI-30" parent="1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" value="Identificar lentidão no processo de retorno" vertex="1">
+          <mxGeometry height="80" width="120" x="615" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="ii_eowGZtbjhDJqmuRMI-31" parent="1" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;" value="Sistema de controle remoto do robô" vertex="1">
+          <mxGeometry height="60" width="185" x="780" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="lfF0NUV_qJrMuRaU3gO9-4" edge="1" parent="1" source="ii_eowGZtbjhDJqmuRMI-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="lfF0NUV_qJrMuRaU3gO9-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ii_eowGZtbjhDJqmuRMI-37" parent="1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" value="Reavaliar rotas com alto histórico de lentidão" vertex="1">
+          <mxGeometry height="80" width="120" x="615" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="ii_eowGZtbjhDJqmuRMI-40" edge="1" parent="1" source="ii_eowGZtbjhDJqmuRMI-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ii_eowGZtbjhDJqmuRMI-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ii_eowGZtbjhDJqmuRMI-41" parent="1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" value="Robôs auxiliares" vertex="1">
+          <mxGeometry height="80" width="120" x="430" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="ii_eowGZtbjhDJqmuRMI-42" edge="1" parent="1" source="ii_eowGZtbjhDJqmuRMI-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ii_eowGZtbjhDJqmuRMI-44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lfF0NUV_qJrMuRaU3gO9-2" edge="1" parent="1" source="ii_eowGZtbjhDJqmuRMI-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="lfF0NUV_qJrMuRaU3gO9-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ii_eowGZtbjhDJqmuRMI-43" parent="1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" value="Agilizar a entrega a partir do ponto de controle" vertex="1">
+          <mxGeometry height="80" width="120" x="590" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="ii_eowGZtbjhDJqmuRMI-44" parent="1" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;" value="Sistema de rastreamento do robô voltando com reurso ao ponto de controle" vertex="1">
+          <mxGeometry height="90" width="180" x="730" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ii_eowGZtbjhDJqmuRMI-46" edge="1" parent="1" source="ii_eowGZtbjhDJqmuRMI-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ii_eowGZtbjhDJqmuRMI-41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ii_eowGZtbjhDJqmuRMI-45" parent="1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" value="Retorno ao ponto de controle com sucesso" vertex="1">
+          <mxGeometry height="80" width="120" x="260" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="lfF0NUV_qJrMuRaU3gO9-1" parent="1" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;" value="Algoritmo de pré-mapeamento do destino do recurso a partir do ponto de controle" vertex="1">
+          <mxGeometry height="70" width="245" x="735" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="lfF0NUV_qJrMuRaU3gO9-3" parent="1" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;" value="Relatório de rotas com maiores taxas de congestionamento e falhas" vertex="1">
+          <mxGeometry height="70" width="207.5" x="780" y="355" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

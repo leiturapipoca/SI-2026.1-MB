@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="JO3Rj3MgejmtWh1Gpx8n">
+    <mxGraphModel dx="1348" dy="1964" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="YMrEujks9QjhubM5seHR-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="595" width="640" x="70" y="-10" as="geometry" />
+        </mxCell>
+        <mxCell id="YMrEujks9QjhubM5seHR-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="495" width="470" x="160" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="YMrEujks9QjhubM5seHR-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="315" width="250" x="260" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="YMrEujks9QjhubM5seHR-6" parent="1" style="shape=actor;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Agente&lt;/div&gt;&lt;div&gt;Solicitante&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="40" x="290" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="YMrEujks9QjhubM5seHR-7" parent="1" style="shape=actor;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Gerente do setor&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="40" x="420" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="YMrEujks9QjhubM5seHR-8" parent="1" style="label;whiteSpace=wrap;html=1;image=img/clipart/Gear_128x128.png" value="Estoque" vertex="1">
+          <mxGeometry height="30" width="110" x="270" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="YMrEujks9QjhubM5seHR-9" parent="1" style="label;whiteSpace=wrap;html=1;image=img/clipart/Gear_128x128.png" value="Estação de recarga" vertex="1">
+          <mxGeometry height="40" width="100" x="390" y="407.5" as="geometry" />
+        </mxCell>
+        <mxCell id="YMrEujks9QjhubM5seHR-10" parent="1" style="label;whiteSpace=wrap;html=1;image=img/clipart/Gear_128x128.png" value="Ponto de Controle" vertex="1">
+          <mxGeometry height="42.5" width="115" x="320" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="YMrEujks9QjhubM5seHR-11" parent="1" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="Operational Area" vertex="1">
+          <mxGeometry height="40" width="100" x="340" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="YMrEujks9QjhubM5seHR-12" parent="1" style="shape=actor;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Cliente&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="40" x="180" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="YMrEujks9QjhubM5seHR-13" parent="1" style="shape=actor;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Consumidor&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="40" x="220" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="YMrEujks9QjhubM5seHR-14" parent="1" style="shape=actor;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Funcionários Beneficiados&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="40" x="520" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="YMrEujks9QjhubM5seHR-15" parent="1" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="Containning Bussiness" vertex="1">
+          <mxGeometry height="40" width="100" x="340" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="YMrEujks9QjhubM5seHR-16" parent="1" style="shape=actor;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Fornecedores de produtos&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="40" x="90" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="YMrEujks9QjhubM5seHR-17" parent="1" style="shape=actor;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Reguladores&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="40" x="140" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="YMrEujks9QjhubM5seHR-18" edge="1" parent="1" source="YMrEujks9QjhubM5seHR-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=-0.05;entryY=0.867;entryDx=0;entryDy=0;entryPerimeter=0;" target="YMrEujks9QjhubM5seHR-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YMrEujks9QjhubM5seHR-19" parent="1" style="shape=actor;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Funcionários prejudicados&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="40" x="580" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="YMrEujks9QjhubM5seHR-20" parent="1" style="shape=actor;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Espiões/Hackers/&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="40" x="200" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="YMrEujks9QjhubM5seHR-21" parent="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="Wider enviroment" vertex="1">
+          <mxGeometry height="45" width="90" x="345" y="10" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

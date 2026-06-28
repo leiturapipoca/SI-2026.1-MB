@@ -1,0 +1,954 @@
+{
+  "actors": [],
+  "orphans": [
+    {
+      "id": "b2e67db4-c3de-4543-94a4-a3f23291c2a5",
+      "text": "  Goal1-Achieve [EntregaDoRecursoProAgente]",
+      "type": "kaos.BehavioralGoal",
+      "x": 1248,
+      "y": 32,
+      "customProperties": {
+        "Type": "",
+        "Category": "",
+        "Source": "",
+        "Priority": "",
+        "Issue": "",
+        "FormalSpec": "",
+        "FitCriterion": "",
+        "Stability": "",
+        "Description": ""
+      }
+    },
+    {
+      "id": "ec012588-4d08-497f-b3c8-2214c9741edb",
+      "text": "Goal2-Achieve[AlocaçãoDeRobôs]",
+      "type": "kaos.BehavioralGoal",
+      "x": 315,
+      "y": 88,
+      "customProperties": {
+        "Type": "",
+        "Category": "",
+        "Source": "",
+        "Priority": "",
+        "Issue": "",
+        "FormalSpec": "",
+        "FitCriterion": "",
+        "Stability": "",
+        "Description": ""
+      }
+    },
+    {
+      "id": "0e58b4bd-b991-4720-8f63-6131d5c833c1",
+      "text": "Goal3-Achieve[ChegarNoEstoque]",
+      "type": "kaos.BehavioralGoal",
+      "x": 1002,
+      "y": 166,
+      "customProperties": {
+        "Type": "",
+        "Category": "",
+        "Source": "",
+        "Priority": "",
+        "Issue": "",
+        "FormalSpec": "",
+        "FitCriterion": "",
+        "Stability": "",
+        "Description": ""
+      }
+    },
+    {
+      "id": "12bac73a-7a94-49c0-bd60-e38e4346efe3",
+      "text": "Goal4-Achieve[ColetaDeRecursos]",
+      "type": "kaos.BehavioralGoal",
+      "x": 1622,
+      "y": 211,
+      "customProperties": {
+        "Type": "",
+        "Category": "",
+        "Source": "",
+        "Priority": "",
+        "Issue": "",
+        "FormalSpec": "",
+        "FitCriterion": "",
+        "Stability": "",
+        "Description": ""
+      }
+    },
+    {
+      "id": "a4a4c750-1677-48da-b886-733cc172807c",
+      "text": "Goal5-Achieve[LevarRecursosParaAgenteSolicitante]",
+      "type": "kaos.BehavioralGoal",
+      "x": 2379,
+      "y": 220,
+      "customProperties": {
+        "Type": "",
+        "Category": "",
+        "Source": "",
+        "Priority": "",
+        "Issue": "",
+        "FormalSpec": "",
+        "FitCriterion": "",
+        "Stability": "",
+        "Description": ""
+      }
+    },
+    {
+      "id": "66184d49-2ea7-4da8-99b5-f8a9fb0cd48b",
+      "text": "Req: Achieve[AlocaUmRobô]",
+      "type": "kaos.BehavioralGoal",
+      "x": 159,
+      "y": 226,
+      "customProperties": {
+        "Type": "",
+        "Category": "",
+        "Source": "",
+        "Priority": "",
+        "Issue": "",
+        "FormalSpec": "",
+        "FitCriterion": "",
+        "Stability": "",
+        "Description": ""
+      }
+    },
+    {
+      "id": "0cc63b94-0a41-4b41-8e90-1fa079e22d87",
+      "text": "Req: Achieve [AlocaMúltiplosRobôs]",
+      "type": "kaos.BehavioralGoal",
+      "x": 418,
+      "y": 216,
+      "customProperties": {
+        "Type": "",
+        "Category": "",
+        "Source": "",
+        "Priority": "",
+        "Issue": "",
+        "FormalSpec": "",
+        "FitCriterion": "",
+        "Stability": "",
+        "Description": ""
+      }
+    },
+    {
+      "id": "d41e31cf-6923-4e54-b0b1-a36dd6ce8af0",
+      "text": "Goal-Maintain[RoboOperacionalNaFaseDeColeta]",
+      "type": "kaos.BehavioralGoal",
+      "x": 695,
+      "y": 255,
+      "customProperties": {
+        "Type": "",
+        "Category": "",
+        "Source": "",
+        "Priority": "",
+        "Issue": "",
+        "FormalSpec": "",
+        "FitCriterion": "",
+        "Stability": "",
+        "Description": ""
+      }
+    },
+    {
+      "id": "444e9f11-6826-418c-8dac-00c95b23b35d",
+      "text": "Req: Maintain[MaisDe10%DeBateria]",
+      "type": "kaos.BehavioralGoal",
+      "x": 561,
+      "y": 360,
+      "customProperties": {
+        "Type": "",
+        "Category": "",
+        "Source": "",
+        "Priority": "",
+        "Issue": "",
+        "FormalSpec": "",
+        "FitCriterion": "",
+        "Stability": "",
+        "Description": ""
+      }
+    },
+    {
+      "id": "249e97f7-dd10-4d20-a63d-b8ee84729783",
+      "text": "Req: Achieve[RepassarAColetaPraOutroRobô]",
+      "type": "kaos.BehavioralGoal",
+      "x": 876.5,
+      "y": 358,
+      "customProperties": {
+        "Type": "",
+        "Category": "",
+        "Source": "",
+        "Priority": "",
+        "Issue": "",
+        "FormalSpec": "",
+        "FitCriterion": "",
+        "Stability": "",
+        "Description": ""
+      }
+    },
+    {
+      "id": "a1adb0e6-b7c9-4014-8b8f-d4b7f730b673",
+      "text": "Dom: Existe Robô Disponível",
+      "type": "kaos.BehavioralGoal",
+      "x": 26,
+      "y": 310,
+      "customProperties": {
+        "Type": "",
+        "Category": "",
+        "Source": "",
+        "Priority": "",
+        "Issue": "",
+        "FormalSpec": "",
+        "FitCriterion": "",
+        "Stability": "",
+        "Description": ""
+      }
+    },
+    {
+      "id": "946539ac-4ee7-45c8-a0cd-a263041ab4cc",
+      "text": "Dom: Existem Robôs Disponíveis",
+      "type": "kaos.BehavioralGoal",
+      "x": 325,
+      "y": 314,
+      "customProperties": {
+        "Type": "",
+        "Category": "",
+        "Source": "",
+        "Priority": "",
+        "Issue": "",
+        "FormalSpec": "",
+        "FitCriterion": "",
+        "Stability": "",
+        "Description": ""
+      }
+    },
+    {
+      "id": "9fb1c242-e421-4b83-b45c-397a57fa06b6",
+      "text": "Req: Achieve[EnviarSolicitaçãoProEstoque]",
+      "type": "kaos.BehavioralGoal",
+      "x": 1336,
+      "y": 253,
+      "customProperties": {
+        "Type": "",
+        "Category": "",
+        "Source": "",
+        "Priority": "",
+        "Issue": "",
+        "FormalSpec": "",
+        "FitCriterion": "",
+        "Stability": "",
+        "Description": ""
+      }
+    },
+    {
+      "id": "7591e412-d22a-4a28-93ac-6242253b61e9",
+      "text": "Req: Achieve[ColetaDosRecursosRequeridos]",
+      "type": "kaos.BehavioralGoal",
+      "x": 1740,
+      "y": 284,
+      "customProperties": {
+        "Type": "",
+        "Category": "",
+        "Source": "",
+        "Priority": "",
+        "Issue": "",
+        "FormalSpec": "",
+        "FitCriterion": "",
+        "Stability": "",
+        "Description": ""
+      }
+    },
+    {
+      "id": "be550f99-b9cd-4446-bd63-1c7870ac2d94",
+      "text": "Dom: Equipamentos corretos foram separados",
+      "type": "kaos.BehavioralGoal",
+      "x": 1310,
+      "y": 322,
+      "customProperties": {
+        "Type": "",
+        "Category": "",
+        "Source": "",
+        "Priority": "",
+        "Issue": "",
+        "FormalSpec": "",
+        "FitCriterion": "",
+        "Stability": "",
+        "Description": ""
+      }
+    },
+    {
+      "id": "0492ad9f-c1dd-46b6-814f-6b8a924f6e3e",
+      "text": "Req: Achieve[MaisDe30%DeEnergia]",
+      "type": "kaos.BehavioralGoal",
+      "x": 2192,
+      "y": 319,
+      "customProperties": {
+        "Type": "",
+        "Category": "",
+        "Source": "",
+        "Priority": "",
+        "Issue": "",
+        "FormalSpec": "",
+        "FitCriterion": "",
+        "Stability": "",
+        "Description": ""
+      }
+    },
+    {
+      "id": "8a4dabbc-b3f5-4e20-b030-6e78d2235e49",
+      "text": "Goal - Achieve[RetornoAoPontoDeControle]",
+      "type": "kaos.BehavioralGoal",
+      "x": 2505,
+      "y": 328,
+      "customProperties": {
+        "Type": "",
+        "Category": "",
+        "Source": "",
+        "Priority": "",
+        "Issue": "",
+        "FormalSpec": "",
+        "FitCriterion": "",
+        "Stability": "",
+        "Description": ""
+      }
+    },
+    {
+      "id": "2cb23f81-47b6-4bc3-9b27-41262443156c",
+      "text": "Req: Achieve[RepassaATarefaPraOutroRobô]",
+      "type": "kaos.BehavioralGoal",
+      "x": 2324,
+      "y": 408,
+      "customProperties": {
+        "Type": "",
+        "Category": "",
+        "Source": "",
+        "Priority": "",
+        "Issue": "",
+        "FormalSpec": "",
+        "FitCriterion": "",
+        "Stability": "",
+        "Description": ""
+      }
+    },
+    {
+      "id": "a7525dce-c184-4d6f-b910-a2b141161822",
+      "text": "Req: Avoid[NãoRetornoAoPontoDeControle]",
+      "type": "kaos.BehavioralGoal",
+      "x": 2682,
+      "y": 417,
+      "customProperties": {
+        "Type": "",
+        "Category": "",
+        "Source": "",
+        "Priority": "",
+        "Issue": "",
+        "FormalSpec": "",
+        "FitCriterion": "",
+        "Stability": "",
+        "Description": ""
+      }
+    },
+    {
+      "id": "b9c65cc7-82c1-49c0-9e48-9c09b4bf49dd",
+      "text": "Logística de Estoque",
+      "type": "kaos.Agent",
+      "x": 1390,
+      "y": 418
+    },
+    {
+      "id": "71f42d0d-04c1-4e99-837e-9fed4a7816a6",
+      "text": "Dom: Recursos Estão Disponíveis",
+      "type": "kaos.BehavioralGoal",
+      "x": 1613.5,
+      "y": 363,
+      "customProperties": {
+        "Type": "",
+        "Category": "",
+        "Source": "",
+        "Priority": "",
+        "Issue": "",
+        "FormalSpec": "",
+        "FitCriterion": "",
+        "Stability": "",
+        "Description": ""
+      }
+    }
+  ],
+  "dependencies": [],
+  "links": [
+    {
+      "hub": {
+        "id": "9e5c0c96-0b6f-4851-a10a-b9b63dbdcf6c",
+        "text": "RefinementLinkHub",
+        "type": "kaos.RefinementLinkHub",
+        "x": 1269,
+        "y": 93,
+        "customProperties": {
+          "SysRef": "",
+          "Status": "",
+          "Tactic": ""
+        }
+      },
+      "starts": [
+        {
+          "id": "4e1e4d84-b2b1-4da0-92fc-2403ed4326da",
+          "type": "kaos.RefinementLinkStart",
+          "source": "ec012588-4d08-497f-b3c8-2214c9741edb",
+          "target": "9e5c0c96-0b6f-4851-a10a-b9b63dbdcf6c"
+        },
+        {
+          "id": "c1b4aa89-8fc4-4bf5-9dac-afe5820a1809",
+          "type": "kaos.RefinementLinkStart",
+          "source": "0e58b4bd-b991-4720-8f63-6131d5c833c1",
+          "target": "9e5c0c96-0b6f-4851-a10a-b9b63dbdcf6c"
+        },
+        {
+          "id": "fbb59a7c-4062-49d7-bf0f-16828b425693",
+          "type": "kaos.RefinementLinkStart",
+          "source": "12bac73a-7a94-49c0-bd60-e38e4346efe3",
+          "target": "9e5c0c96-0b6f-4851-a10a-b9b63dbdcf6c"
+        },
+        {
+          "id": "1ebd0f74-a18f-44bf-a6c8-ecf06db50731",
+          "type": "kaos.RefinementLinkStart",
+          "source": "a4a4c750-1677-48da-b886-733cc172807c",
+          "target": "9e5c0c96-0b6f-4851-a10a-b9b63dbdcf6c"
+        }
+      ],
+      "end": {
+        "id": "02a26031-5435-4c1f-be8d-120a9e254959",
+        "type": "kaos.RefinementLinkEnd",
+        "source": "9e5c0c96-0b6f-4851-a10a-b9b63dbdcf6c",
+        "target": "b2e67db4-c3de-4543-94a4-a3f23291c2a5"
+      }
+    },
+    {
+      "hub": {
+        "id": "d116a3bf-4452-47cb-937a-49826008b4bd",
+        "type": "kaos.RefinementLinkHub",
+        "x": 267,
+        "y": 149,
+        "customProperties": {
+          "SysRef": "",
+          "Status": "",
+          "Tactic": ""
+        }
+      },
+      "starts": [
+        {
+          "id": "f121dd94-8b04-4225-b717-0301e1cb33e5",
+          "type": "kaos.RefinementLinkStart",
+          "source": "66184d49-2ea7-4da8-99b5-f8a9fb0cd48b",
+          "target": "d116a3bf-4452-47cb-937a-49826008b4bd"
+        }
+      ],
+      "end": {
+        "id": "53d16179-b9ed-41bd-b5c1-0201c69cd805",
+        "type": "kaos.RefinementLinkEnd",
+        "source": "d116a3bf-4452-47cb-937a-49826008b4bd",
+        "target": "ec012588-4d08-497f-b3c8-2214c9741edb"
+      }
+    },
+    {
+      "hub": {
+        "id": "7a5d8d44-f734-443f-882d-8fe1802b413f",
+        "type": "kaos.RefinementLinkHub",
+        "x": 447,
+        "y": 153,
+        "customProperties": {
+          "SysRef": "",
+          "Status": "",
+          "Tactic": ""
+        }
+      },
+      "starts": [
+        {
+          "id": "36cf3b71-45e5-4027-9cfb-9ff2643d892a",
+          "type": "kaos.RefinementLinkStart",
+          "source": "0cc63b94-0a41-4b41-8e90-1fa079e22d87",
+          "target": "7a5d8d44-f734-443f-882d-8fe1802b413f"
+        }
+      ],
+      "end": {
+        "id": "48e61059-aafb-4a0e-8400-6f9a0eca87b4",
+        "type": "kaos.RefinementLinkEnd",
+        "source": "7a5d8d44-f734-443f-882d-8fe1802b413f",
+        "target": "ec012588-4d08-497f-b3c8-2214c9741edb"
+      }
+    },
+    {
+      "hub": {
+        "id": "3ed41885-99b2-4fa8-95b3-637b1a1d12cc",
+        "type": "kaos.RefinementLinkHub",
+        "x": 1058,
+        "y": 207,
+        "customProperties": {
+          "SysRef": "",
+          "Status": "",
+          "Tactic": ""
+        }
+      },
+      "starts": [
+        {
+          "id": "d9f6760c-b74e-42d3-a2e2-b933239350e3",
+          "type": "kaos.RefinementLinkStart",
+          "source": "d41e31cf-6923-4e54-b0b1-a36dd6ce8af0",
+          "target": "3ed41885-99b2-4fa8-95b3-637b1a1d12cc"
+        }
+      ],
+      "end": {
+        "id": "2e1f8d35-9a97-4e43-a15b-cbd62d0c9c15",
+        "type": "kaos.RefinementLinkEnd",
+        "source": "3ed41885-99b2-4fa8-95b3-637b1a1d12cc",
+        "target": "0e58b4bd-b991-4720-8f63-6131d5c833c1"
+      }
+    },
+    {
+      "hub": {
+        "id": "ceb731d3-df09-4373-a9f4-760b562ac566",
+        "type": "kaos.RefinementLinkHub",
+        "x": 705,
+        "y": 309,
+        "customProperties": {
+          "SysRef": "",
+          "Status": "",
+          "Tactic": ""
+        }
+      },
+      "starts": [
+        {
+          "id": "41ab9b02-b722-4346-9689-d37df246190d",
+          "type": "kaos.RefinementLinkStart",
+          "source": "444e9f11-6826-418c-8dac-00c95b23b35d",
+          "target": "ceb731d3-df09-4373-a9f4-760b562ac566"
+        }
+      ],
+      "end": {
+        "id": "16ed042d-8072-44b6-80a6-16a5b04f8b5a",
+        "type": "kaos.RefinementLinkEnd",
+        "source": "ceb731d3-df09-4373-a9f4-760b562ac566",
+        "target": "d41e31cf-6923-4e54-b0b1-a36dd6ce8af0"
+      }
+    },
+    {
+      "hub": {
+        "id": "e4edfe7e-21f6-41d8-aa7e-1ca5a1b51285",
+        "type": "kaos.RefinementLinkHub",
+        "x": 944,
+        "y": 311,
+        "customProperties": {
+          "SysRef": "",
+          "Status": "",
+          "Tactic": ""
+        }
+      },
+      "starts": [
+        {
+          "id": "76995c44-b272-444c-bdc8-c6af1e308dbf",
+          "type": "kaos.RefinementLinkStart",
+          "source": "249e97f7-dd10-4d20-a63d-b8ee84729783",
+          "target": "e4edfe7e-21f6-41d8-aa7e-1ca5a1b51285"
+        }
+      ],
+      "end": {
+        "id": "3566e6d7-7a5c-4710-9b40-ffe02d48f3a8",
+        "type": "kaos.RefinementLinkEnd",
+        "source": "e4edfe7e-21f6-41d8-aa7e-1ca5a1b51285",
+        "target": "d41e31cf-6923-4e54-b0b1-a36dd6ce8af0"
+      }
+    },
+    {
+      "hub": {
+        "id": "38bc195d-06ef-4d10-8cbb-e6394af108ed",
+        "type": "kaos.RefinementLinkHub",
+        "x": 124,
+        "y": 265,
+        "customProperties": {
+          "SysRef": "",
+          "Status": "",
+          "Tactic": ""
+        }
+      },
+      "starts": [
+        {
+          "id": "1beb9925-f38f-410d-a141-aaea8737cb29",
+          "type": "kaos.RefinementLinkStart",
+          "source": "a1adb0e6-b7c9-4014-8b8f-d4b7f730b673",
+          "target": "38bc195d-06ef-4d10-8cbb-e6394af108ed"
+        }
+      ],
+      "end": {
+        "id": "3f761f17-8d23-49a2-96e7-887499bb42bc",
+        "type": "kaos.RefinementLinkEnd",
+        "source": "38bc195d-06ef-4d10-8cbb-e6394af108ed",
+        "target": "66184d49-2ea7-4da8-99b5-f8a9fb0cd48b"
+      }
+    },
+    {
+      "hub": {
+        "id": "9437d093-1899-48fb-bbbf-2aba8e88797d",
+        "type": "kaos.RefinementLinkHub",
+        "x": 453,
+        "y": 272,
+        "customProperties": {
+          "SysRef": "",
+          "Status": "",
+          "Tactic": ""
+        }
+      },
+      "starts": [
+        {
+          "id": "6b08add5-bc25-4743-9f35-ef9774e5c68e",
+          "type": "kaos.RefinementLinkStart",
+          "source": "946539ac-4ee7-45c8-a0cd-a263041ab4cc",
+          "target": "9437d093-1899-48fb-bbbf-2aba8e88797d"
+        }
+      ],
+      "end": {
+        "id": "b30ed202-4d5d-4eb4-a2ca-d0ef70dbd477",
+        "type": "kaos.RefinementLinkEnd",
+        "source": "9437d093-1899-48fb-bbbf-2aba8e88797d",
+        "target": "0cc63b94-0a41-4b41-8e90-1fa079e22d87"
+      }
+    },
+    {
+      "hub": {
+        "id": "f4d48543-88c6-421a-b556-434d4c4f5bf8",
+        "type": "kaos.RefinementLinkHub",
+        "x": 1685,
+        "y": 248,
+        "customProperties": {
+          "SysRef": "",
+          "Status": "",
+          "Tactic": ""
+        }
+      },
+      "starts": [
+        {
+          "id": "d7ad6c32-0cb4-41ad-9415-6a026910cf77",
+          "type": "kaos.RefinementLinkStart",
+          "source": "9fb1c242-e421-4b83-b45c-397a57fa06b6",
+          "target": "f4d48543-88c6-421a-b556-434d4c4f5bf8"
+        },
+        {
+          "id": "f87ff1ab-ecb1-4fe7-9593-9fd5fda4e13d",
+          "type": "kaos.RefinementLinkStart",
+          "source": "7591e412-d22a-4a28-93ac-6242253b61e9",
+          "target": "f4d48543-88c6-421a-b556-434d4c4f5bf8"
+        },
+        {
+          "id": "43ea3deb-13c6-4fc0-9233-565193e556d1",
+          "type": "kaos.RefinementLinkStart",
+          "source": "be550f99-b9cd-4446-bd63-1c7870ac2d94",
+          "target": "f4d48543-88c6-421a-b556-434d4c4f5bf8"
+        },
+        {
+          "id": "d5b99b1e-de49-48c5-b308-2e3a970aa53c",
+          "type": "kaos.RefinementLinkStart",
+          "source": "71f42d0d-04c1-4e99-837e-9fed4a7816a6",
+          "target": "f4d48543-88c6-421a-b556-434d4c4f5bf8"
+        }
+      ],
+      "end": {
+        "id": "c76ba100-4926-495a-b0a6-52d42e0abd0d",
+        "type": "kaos.RefinementLinkEnd",
+        "source": "f4d48543-88c6-421a-b556-434d4c4f5bf8",
+        "target": "12bac73a-7a94-49c0-bd60-e38e4346efe3"
+      }
+    },
+    {
+      "hub": {
+        "id": "a5d32ce7-c21b-4a9a-94a0-6219d73f211f",
+        "type": "kaos.RefinementLinkHub",
+        "x": 2417,
+        "y": 275,
+        "customProperties": {
+          "SysRef": "",
+          "Status": "",
+          "Tactic": ""
+        }
+      },
+      "starts": [
+        {
+          "id": "04c19696-07da-4639-bc44-aee552671326",
+          "type": "kaos.RefinementLinkStart",
+          "source": "0492ad9f-c1dd-46b6-814f-6b8a924f6e3e",
+          "target": "a5d32ce7-c21b-4a9a-94a0-6219d73f211f"
+        }
+      ],
+      "end": {
+        "id": "53856400-5065-4aac-8773-dab1e8681ed2",
+        "type": "kaos.RefinementLinkEnd",
+        "source": "a5d32ce7-c21b-4a9a-94a0-6219d73f211f",
+        "target": "a4a4c750-1677-48da-b886-733cc172807c"
+      }
+    },
+    {
+      "hub": {
+        "id": "7f6fed8a-48c2-48fb-a6cc-4c7ad6a10d2f",
+        "type": "kaos.RefinementLinkHub",
+        "x": 2614,
+        "y": 282,
+        "customProperties": {
+          "SysRef": "",
+          "Status": "",
+          "Tactic": ""
+        }
+      },
+      "starts": [
+        {
+          "id": "a50b5b2e-e436-4ff7-b283-74446da7256d",
+          "type": "kaos.RefinementLinkStart",
+          "source": "8a4dabbc-b3f5-4e20-b030-6e78d2235e49",
+          "target": "7f6fed8a-48c2-48fb-a6cc-4c7ad6a10d2f"
+        }
+      ],
+      "end": {
+        "id": "fcb1c7de-6855-463d-b2ea-fa059cbdb675",
+        "type": "kaos.RefinementLinkEnd",
+        "source": "7f6fed8a-48c2-48fb-a6cc-4c7ad6a10d2f",
+        "target": "a4a4c750-1677-48da-b886-733cc172807c"
+      }
+    },
+    {
+      "hub": {
+        "id": "5f20968c-399d-4598-8128-4a12e7e5655c",
+        "type": "kaos.RefinementLinkHub",
+        "x": 2557,
+        "y": 354,
+        "customProperties": {
+          "SysRef": "",
+          "Status": "",
+          "Tactic": ""
+        }
+      },
+      "starts": [
+        {
+          "id": "39e7989f-8ce8-47eb-a0fc-eb9b4992141d",
+          "type": "kaos.RefinementLinkStart",
+          "source": "2cb23f81-47b6-4bc3-9b27-41262443156c",
+          "target": "5f20968c-399d-4598-8128-4a12e7e5655c"
+        }
+      ],
+      "end": {
+        "id": "e3362a1b-351c-4cb3-9bb0-bd36979b89ad",
+        "type": "kaos.RefinementLinkEnd",
+        "source": "5f20968c-399d-4598-8128-4a12e7e5655c",
+        "target": "8a4dabbc-b3f5-4e20-b030-6e78d2235e49"
+      }
+    },
+    {
+      "hub": {
+        "id": "2863fd86-3012-491f-9535-8a82bd896c84",
+        "type": "kaos.RefinementLinkHub",
+        "x": 2753.156219482422,
+        "y": 372.5,
+        "customProperties": {
+          "SysRef": "",
+          "Status": "",
+          "Tactic": ""
+        }
+      },
+      "starts": [
+        {
+          "id": "cc534d7f-b648-4372-acf2-0f511de80689",
+          "type": "kaos.RefinementLinkStart",
+          "source": "a7525dce-c184-4d6f-b910-a2b141161822",
+          "target": "2863fd86-3012-491f-9535-8a82bd896c84"
+        }
+      ],
+      "end": {
+        "id": "9882eac1-23d8-42e9-bdbe-5e28a844ae41",
+        "type": "kaos.RefinementLinkEnd",
+        "source": "2863fd86-3012-491f-9535-8a82bd896c84",
+        "target": "8a4dabbc-b3f5-4e20-b030-6e78d2235e49"
+      }
+    },
+    {
+      "id": "b91fcf94-993b-41fc-8a93-04bdf4991ea6",
+      "type": "kaos.ResponsibilityAssignment",
+      "source": "b9c65cc7-82c1-49c0-9e48-9c09b4bf49dd",
+      "target": "be550f99-b9cd-4446-bd63-1c7870ac2d94"
+    }
+  ],
+  "display": {
+    "b2e67db4-c3de-4543-94a4-a3f23291c2a5": {
+      "backgroundColor": "#32FAF3",
+      "width": 279.89581298828125,
+      "height": 31.104164123535156
+    },
+    "ec012588-4d08-497f-b3c8-2214c9741edb": {
+      "backgroundColor": "#32FAF3",
+      "width": 239.89581298828125,
+      "height": 41.5
+    },
+    "0e58b4bd-b991-4720-8f63-6131d5c833c1": {
+      "backgroundColor": "#32FAF3",
+      "width": 243.5625,
+      "height": 34.5
+    },
+    "12bac73a-7a94-49c0-bd60-e38e4346efe3": {
+      "backgroundColor": "#32FAF3",
+      "width": 242.89581298828125,
+      "height": 32.5
+    },
+    "a4a4c750-1677-48da-b886-733cc172807c": {
+      "backgroundColor": "#32FAF3",
+      "width": 377.22918701171875,
+      "height": 51.5
+    },
+    "9e5c0c96-0b6f-4851-a10a-b9b63dbdcf6c": {
+      "width": 46.70001220703125,
+      "height": 31.300003051757812
+    },
+    "66184d49-2ea7-4da8-99b5-f8a9fb0cd48b": {
+      "backgroundColor": "#67FA61",
+      "width": 200.89581298828125,
+      "height": 39.5
+    },
+    "d116a3bf-4452-47cb-937a-49826008b4bd": {
+      "width": 20,
+      "height": 20
+    },
+    "0cc63b94-0a41-4b41-8e90-1fa079e22d87": {
+      "backgroundColor": "#67FA61",
+      "width": 171.89581298828125,
+      "height": 41.5
+    },
+    "7a5d8d44-f734-443f-882d-8fe1802b413f": {
+      "width": 20,
+      "height": 20
+    },
+    "d41e31cf-6923-4e54-b0b1-a36dd6ce8af0": {
+      "backgroundColor": "#32FAF3",
+      "width": 395.72914123535156,
+      "height": 50.5
+    },
+    "3ed41885-99b2-4fa8-95b3-637b1a1d12cc": {
+      "width": 20,
+      "height": 20
+    },
+    "444e9f11-6826-418c-8dac-00c95b23b35d": {
+      "backgroundColor": "#67FA61",
+      "width": 267.89581298828125,
+      "height": 20
+    },
+    "ceb731d3-df09-4373-a9f4-760b562ac566": {
+      "width": 20,
+      "height": 20
+    },
+    "249e97f7-dd10-4d20-a63d-b8ee84729783": {
+      "backgroundColor": "#67FA61",
+      "width": 351.39581298828125,
+      "height": 20
+    },
+    "e4edfe7e-21f6-41d8-aa7e-1ca5a1b51285": {
+      "width": 20,
+      "height": 20
+    },
+    "a1adb0e6-b7c9-4014-8b8f-d4b7f730b673": {
+      "backgroundColor": "#D55FFA",
+      "width": 200.39581298828125,
+      "height": 29.5
+    },
+    "38bc195d-06ef-4d10-8cbb-e6394af108ed": {
+      "width": 20,
+      "height": 20
+    },
+    "946539ac-4ee7-45c8-a0cd-a263041ab4cc": {
+      "backgroundColor": "#D55FFA",
+      "width": 246.89581298828125,
+      "height": 31.5
+    },
+    "9437d093-1899-48fb-bbbf-2aba8e88797d": {
+      "width": 20,
+      "height": 20
+    },
+    "9fb1c242-e421-4b83-b45c-397a57fa06b6": {
+      "backgroundColor": "#67FA61",
+      "width": 311.89581298828125,
+      "height": 33.5
+    },
+    "f4d48543-88c6-421a-b556-434d4c4f5bf8": {
+      "width": 20,
+      "height": 20
+    },
+    "7591e412-d22a-4a28-93ac-6242253b61e9": {
+      "backgroundColor": "#67FA61",
+      "width": 325.89581298828125,
+      "height": 37.5
+    },
+    "be550f99-b9cd-4446-bd63-1c7870ac2d94": {
+      "backgroundColor": "#D55FFA",
+      "width": 349.39581298828125,
+      "height": 20
+    },
+    "0492ad9f-c1dd-46b6-814f-6b8a924f6e3e": {
+      "backgroundColor": "#67FA61",
+      "width": 274.06243896484375,
+      "height": 30.5
+    },
+    "a5d32ce7-c21b-4a9a-94a0-6219d73f211f": {
+      "width": 20,
+      "height": 20
+    },
+    "8a4dabbc-b3f5-4e20-b030-6e78d2235e49": {
+      "backgroundColor": "#32FAF3",
+      "width": 322.56243896484375,
+      "height": 25.5
+    },
+    "7f6fed8a-48c2-48fb-a6cc-4c7ad6a10d2f": {
+      "width": 20,
+      "height": 20
+    },
+    "2cb23f81-47b6-4bc3-9b27-41262443156c": {
+      "backgroundColor": "#67FA61",
+      "width": 332.56243896484375,
+      "height": 50.5
+    },
+    "5f20968c-399d-4598-8128-4a12e7e5655c": {
+      "width": 20,
+      "height": 20
+    },
+    "a7525dce-c184-4d6f-b910-a2b141161822": {
+      "backgroundColor": "#67FA61",
+      "width": 316.06243896484375,
+      "height": 36.5
+    },
+    "2863fd86-3012-491f-9535-8a82bd896c84": {
+      "width": 20,
+      "height": 20
+    },
+    "b9c65cc7-82c1-49c0-9e48-9c09b4bf49dd": {
+      "width": 157.22918701171875,
+      "height": 42.5
+    },
+    "71f42d0d-04c1-4e99-837e-9fed4a7816a6": {
+      "backgroundColor": "#D55FFA",
+      "width": 234.0625,
+      "height": 53.5
+    },
+    "b91fcf94-993b-41fc-8a93-04bdf4991ea6": {
+      "vertices": [
+        {
+          "x": 1469,
+          "y": 405
+        },
+        {
+          "x": 1465,
+          "y": 392
+        },
+        {
+          "x": 1472,
+          "y": 372
+        }
+      ]
+    }
+  },
+  "tool": "dsm3-goals",
+  "metamodelVersion": "1.0",
+  "saveDate": "Wed, 24 Jun 2026 23:19:57 GMT",
+  "diagram": {
+    "width": 3195,
+    "height": 1300,
+    "name": "Example KAOS goal model",
+    "customProperties": {
+      "Description": "The tool for KAOS goal models has two noteworthy features: \n - Creation of links with multiple sources (e.g., the AND-refinement of Reliability;\n - Pre-defined properties in goals, refinement links (in the circle) and conflict links"
+    }
+  }
+}

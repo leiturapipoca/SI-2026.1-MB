@@ -1,0 +1,69 @@
+<mxGraphModel dx="1200" dy="1200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="1100" math="0" shadow="0">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+    
+    <mxCell id="story" value="História:&#10;Eu, como robô auxiliar,&#10;quero um algoritmo de pré-mapeamento do destino do recurso a partir do ponto de controle&#10;para agilizar a entrega a partir do ponto de controle" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+      <mxGeometry x="20" y="420" width="280" height="120" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="rule1" value="Regra 1:&#10;QUANDO o robô principal retornar o recurso ao ponto de controle,&#10;ENTÃO o sistema deve atribuir a tarefa restante ao robô auxiliar com o destino pré-mapeado" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+      <mxGeometry x="380" y="160" width="300" height="100" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="rule2" value="Regra 2:&#10;QUANDO o robô principal estiver voltando com o recurso,&#10;ENTÃO o sistema de rastreamento deve atualizar a posição para o robô auxiliar sincronizar a coleta" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+      <mxGeometry x="380" y="700" width="300" height="100" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="e_s_r1" edge="1" parent="1" source="story" target="rule1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_s_r2" edge="1" parent="1" source="story" target="rule2">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="ex1_1" value="Exemplo 1.1: Atribuição direta com destino mapeado&#10;&#10;Dado que o robô principal atinge bateria baixa na fase de entrega&#10;E o robô principal retorna o recurso ao ponto de controle&#10;Quando o sistema aciona o robô auxiliar&#10;Então o sistema envia as coordenadas do ponto de controle e do destino final do recurso&#10;E o robô auxiliar assume a entrega com a rota pré-mapeada" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+      <mxGeometry x="760" y="20" width="460" height="130" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="ex1_2" value="Exemplo 1.2: Espera pela chegada do robô principal&#10;&#10;Dado que o robô principal está retornando ao ponto de controle com o recurso&#10;E o robô auxiliar já está disponível&#10;Quando o robô auxiliar recebe o pré-mapeamento do destino&#10;Então o robô auxiliar se desloca ao ponto de controle&#10;E aguarda a chegada do robô principal para coletar o recurso" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+      <mxGeometry x="760" y="170" width="460" height="130" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="q1" value="Questão 1:&#10;QUANDO o robô principal falhar ao retornar o recurso para o ponto de controle, ENTÃO o algoritmo de pré-mapeamento do robô auxiliar deve ser cancelado?" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+      <mxGeometry x="760" y="320" width="460" height="80" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="e_r1_x1" edge="1" parent="1" source="rule1" target="ex1_1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_r1_x2" edge="1" parent="1" source="rule1" target="ex1_2">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_r1_q1" edge="1" parent="1" source="rule1" target="q1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="ex2_1" value="Exemplo 2.1: Sincronização de chegada&#10;&#10;Dado que o robô principal está a caminho do ponto de controle&#10;E o sistema de rastreamento monitora o tempo de chegada&#10;Quando o tempo estimado de chegada for calculado&#10;Então o sistema aciona o robô auxiliar no tempo exato&#10;E ambos os robôs chegam ao ponto de controle simultaneamente" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+      <mxGeometry x="760" y="560" width="460" height="130" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="ex2_2" value="Exemplo 2.2: Atualização por atraso no retorno&#10;&#10;Dado que o robô principal sofre atraso ao retornar para o ponto de controle&#10;E o sistema de rastreamento detecta o atraso&#10;Quando a nova estimativa de tempo for calculada&#10;Então o sistema atualiza o tempo de partida do robô auxiliar&#10;E evita que o robô auxiliar fique esperando no ponto de controle" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacing=10;" vertex="1" parent="1">
+      <mxGeometry x="760" y="710" width="460" height="130" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="q2" value="Questão 2:&#10;QUANDO o sistema de rastreamento perder o sinal do robô principal, ENTÃO o robô auxiliar deve ir até a última posição conhecida ou aguardar no ponto de controle?" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+      <mxGeometry x="760" y="860" width="460" height="80" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="e_r2_x1" edge="1" parent="1" source="rule2" target="ex2_1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_r2_x2" edge="1" parent="1" source="rule2" target="ex2_2">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_r2_q1" edge="1" parent="1" source="rule2" target="q2">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+  </root>
+</mxGraphModel>

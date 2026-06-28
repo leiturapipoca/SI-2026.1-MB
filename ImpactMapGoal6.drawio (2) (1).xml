@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="HaplXXMKnMOHn9GkSZRW">
+    <mxGraphModel dx="772" dy="476" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="mH7MYIAYTOUrsXnuArnx-1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="mH7MYIAYTOUrsXnuArnx-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="140" y="300" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mH7MYIAYTOUrsXnuArnx-3" edge="1" parent="1" source="mH7MYIAYTOUrsXnuArnx-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="mH7MYIAYTOUrsXnuArnx-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mH7MYIAYTOUrsXnuArnx-4" parent="1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" value="Operadores do Estoque" vertex="1">
+          <mxGeometry height="80" width="120" x="180" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="mH7MYIAYTOUrsXnuArnx-5" edge="1" parent="1" source="mH7MYIAYTOUrsXnuArnx-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="mH7MYIAYTOUrsXnuArnx-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mH7MYIAYTOUrsXnuArnx-6" parent="1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" value="Organização física mais eficiente no compartimento do robô" vertex="1">
+          <mxGeometry height="80" width="120" x="350" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="mH7MYIAYTOUrsXnuArnx-7" parent="1" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;" value="Interface de instruções de empacotamento" vertex="1">
+          <mxGeometry height="60" width="270" x="502.5" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="mH7MYIAYTOUrsXnuArnx-10" edge="1" parent="1" source="mH7MYIAYTOUrsXnuArnx-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="mH7MYIAYTOUrsXnuArnx-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mH7MYIAYTOUrsXnuArnx-11" parent="1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" value="Agente Solicitante" vertex="1">
+          <mxGeometry height="80" width="120" x="180" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="mH7MYIAYTOUrsXnuArnx-12" edge="1" parent="1" source="mH7MYIAYTOUrsXnuArnx-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="mH7MYIAYTOUrsXnuArnx-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mH7MYIAYTOUrsXnuArnx-14" parent="1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" value="Reduzir a quantidade de pedidos totais" vertex="1">
+          <mxGeometry height="80" width="120" x="340" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="mH7MYIAYTOUrsXnuArnx-15" parent="1" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;" value="Opção para adicionar itens durante a fase de coleta caso não altere a rota nem a quantidade dos robôs" vertex="1">
+          <mxGeometry height="85" width="295" x="490" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="mH7MYIAYTOUrsXnuArnx-16" edge="1" parent="1" source="mH7MYIAYTOUrsXnuArnx-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="mH7MYIAYTOUrsXnuArnx-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mH7MYIAYTOUrsXnuArnx-17" parent="1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" value="Utilizar Somente Quantidade Necessária de Robôs" vertex="1">
+          <mxGeometry height="80" width="120" x="20" y="240" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

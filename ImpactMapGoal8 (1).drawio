@@ -1,0 +1,63 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="N1ux_O_Tb-FSgD7_rQuR">
+    <mxGraphModel dx="800" dy="476" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ksuBCMTRIYjIJ9ZzNcZA-1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ksuBCMTRIYjIJ9ZzNcZA-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="150" y="275" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ksuBCMTRIYjIJ9ZzNcZA-2" edge="1" parent="1" source="ksuBCMTRIYjIJ9ZzNcZA-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ksuBCMTRIYjIJ9ZzNcZA-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ksuBCMTRIYjIJ9ZzNcZA-3" parent="1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" value="Robôs" vertex="1">
+          <mxGeometry height="80" width="120" x="210" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="ksuBCMTRIYjIJ9ZzNcZA-4" edge="1" parent="1" source="ksuBCMTRIYjIJ9ZzNcZA-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ksuBCMTRIYjIJ9ZzNcZA-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ksuBCMTRIYjIJ9ZzNcZA-5" parent="1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" value="Cede prioridade de passagem e ponto de controle para agente com menos bateria" vertex="1">
+          <mxGeometry height="80" width="120" x="370" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="ksuBCMTRIYjIJ9ZzNcZA-6" parent="1" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;" value="Sinais na rede dos robôs que alerta quais estão com estado crítico de bateria" vertex="1">
+          <mxGeometry height="70" width="315" x="540" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="ksuBCMTRIYjIJ9ZzNcZA-7" edge="1" parent="1" source="ksuBCMTRIYjIJ9ZzNcZA-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ksuBCMTRIYjIJ9ZzNcZA-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ksuBCMTRIYjIJ9ZzNcZA-15" edge="1" parent="1" source="ksuBCMTRIYjIJ9ZzNcZA-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ksuBCMTRIYjIJ9ZzNcZA-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ksuBCMTRIYjIJ9ZzNcZA-8" parent="1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" value="Agente Solicitante" vertex="1">
+          <mxGeometry height="80" width="120" x="190" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="ksuBCMTRIYjIJ9ZzNcZA-9" edge="1" parent="1" source="ksuBCMTRIYjIJ9ZzNcZA-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ksuBCMTRIYjIJ9ZzNcZA-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ksuBCMTRIYjIJ9ZzNcZA-10" parent="1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" value="Retirada ágil dos recursos&amp;nbsp;" vertex="1">
+          <mxGeometry height="80" width="120" x="350" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="ksuBCMTRIYjIJ9ZzNcZA-11" parent="1" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;" value="Sistema de notificação que indica ao solicitante quanto tempo falta para o robô chegar" vertex="1">
+          <mxGeometry height="85" width="295" x="500" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ksuBCMTRIYjIJ9ZzNcZA-12" edge="1" parent="1" source="ksuBCMTRIYjIJ9ZzNcZA-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ksuBCMTRIYjIJ9ZzNcZA-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ksuBCMTRIYjIJ9ZzNcZA-13" parent="1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" value="Otimizar a fase de entrega do robô" vertex="1">
+          <mxGeometry height="80" width="120" x="30" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="ksuBCMTRIYjIJ9ZzNcZA-17" edge="1" parent="1" source="ksuBCMTRIYjIJ9ZzNcZA-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ksuBCMTRIYjIJ9ZzNcZA-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ksuBCMTRIYjIJ9ZzNcZA-14" parent="1" style="shape=ext;double=1;rounded=1;whiteSpace=wrap;html=1;" value="Sinalizar ativamente o fim de sua solicitação para a rede&amp;nbsp;" vertex="1">
+          <mxGeometry height="80" width="120" x="350" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="ksuBCMTRIYjIJ9ZzNcZA-16" parent="1" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;" value="interface para indicar a conclusão de entrega" vertex="1">
+          <mxGeometry height="95" width="320" x="510" y="142.5" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

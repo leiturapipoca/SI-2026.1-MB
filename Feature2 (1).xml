@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram id="Hg5EnzLFImX-vNyjPjZy" name="Página-1">
+    <mxGraphModel dx="2241" dy="560" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="story" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=center;verticalAlign=middle;spacing=10;" value="Historia:&#xa;Eu, como Agente Solicitante,&#xa;quero uma opcao para adicionar itens durante a fase de coleta caso nao altere a rota nem a quantidade dos robos&#xa;para Reduzir a quantidade de pedidos totais" vertex="1">
+          <mxGeometry height="120" width="280" x="20" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="rule1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=center;verticalAlign=middle;spacing=10;" value="Regra 1:&#xa;QUANDO o Agente Solicitante adicionar itens durante a fase de coleta,&#xa;ENTAO o sistema deve aceitar o item caso nao altere a rota" vertex="1">
+          <mxGeometry height="100" width="300" x="50" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="rule2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=center;verticalAlign=middle;spacing=10;" value="Regra 2:&#xa;QUANDO o Agente Solicitante adicionar itens durante a fase de coleta,&#xa;ENTAO o sistema deve aceitar o item caso nao altere a quantidade dos robos" vertex="1">
+          <mxGeometry height="100" width="300" x="30" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s_r1" edge="1" parent="1" source="story" target="rule1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s_r2" edge="1" parent="1" source="story" target="rule2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ex1_1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacing=10;" value="Exemplo 1.1: Insercao de item sem alterar a rota&#xa;&#xa;Dado que o Agente Solicitante acessou um pedido em andamento&#xa;E o robo esta na fase de coleta&#xa;Quando o Agente Solicitante adiciona itens que estao no mesmo local de coleta atual&#xa;Entao o sistema avalia que a acao nao altera a rota&#xa;E o sistema permite adicionar os itens" vertex="1">
+          <mxGeometry height="130" width="460" x="-130" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="ex1_2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacing=10;" value="Exemplo 1.2: Bloqueio de item por alterar a rota&#xa;&#xa;Dado que o Agente Solicitante acessou um pedido em andamento&#xa;E o robo esta na fase de coleta&#xa;Quando o Agente Solicitante adiciona itens que exigem deslocamento para outro local&#xa;Entao o sistema avalia que a acao altera a rota&#xa;E o sistema bloqueia a opcao para adicionar os itens" vertex="1">
+          <mxGeometry height="130" width="460" x="380" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="q1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=center;verticalAlign=middle;spacing=10;" value="Questao 1:&#xa;QUANDO a opcao para adicionar itens for bloqueada por alterar a rota, ENTAO o sistema deve notificar o Agente Solicitante para criar um novo pedido para aquele item?" vertex="1">
+          <mxGeometry height="80" width="460" x="480" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r1_x1" edge="1" parent="1" source="rule1" target="ex1_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r1_x2" edge="1" parent="1" source="rule1" target="ex1_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r1_q1" edge="1" parent="1" source="rule1" target="q1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ex2_1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacing=10;" value="Exemplo 2.1: Insercao de item sem alterar a quantidade de robos&#xa;&#xa;Dado que o Agente Solicitante acessou um pedido em andamento&#xa;E o robo esta na fase de coleta&#xa;Quando o Agente Solicitante adiciona itens que cabem na capacidade atual do robo&#xa;Entao o sistema avalia que a acao nao altera a quantidade dos robos&#xa;E o sistema permite adicionar os itens" vertex="1">
+          <mxGeometry height="130" width="460" x="410" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="ex2_2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacing=10;" value="Exemplo 2.2: Bloqueio de item por alterar a quantidade de robos&#xa;&#xa;Dado que o Agente Solicitante acessou um pedido em andamento&#xa;E o robo esta na fase de coleta&#xa;Quando o Agente Solicitante adiciona itens que excedem a capacidade limite do robo&#xa;Entao o sistema avalia que a acao exige alterar a quantidade dos robos&#xa;E o sistema bloqueia a opcao para adicionar os itens" vertex="1">
+          <mxGeometry height="130" width="460" x="370" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="q2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=center;verticalAlign=middle;spacing=10;" value="Questao 2:&#xa;QUANDO o Agente Solicitante tenta adicionar itens, ENTAO o sistema deve mostrar na interface quanto espaco o robo ainda tem disponivel na fase de coleta?" vertex="1">
+          <mxGeometry height="80" width="460" x="-200" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r2_x1" edge="1" parent="1" source="rule2" target="ex2_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r2_x2" edge="1" parent="1" source="rule2" target="ex2_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r2_q1" edge="1" parent="1" source="rule2" target="q2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,61 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="7KoBQtZwTc5q07V1l0CQ" name="Página-1">
+    <mxGraphModel dx="2062" dy="453" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="story" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=center;verticalAlign=middle;spacing=10;" value="História:&#xa;Eu, como operador do estoque,&#xa;quero uma funcionalidade de separação antecipada de pedidos&#xa;para aumentar a velocidade de coleta de recursos" vertex="1">
+          <mxGeometry height="120" width="280" x="20" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="rule1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=center;verticalAlign=middle;spacing=10;" value="Regra 1:&#xa;QUANDO o robô iniciar o deslocamento para o local de armazenamento,&#xa;ENTÃO o sistema deve enviar a especificação do recurso para o estoque" vertex="1">
+          <mxGeometry height="100" width="300" x="20" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="rule2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=center;verticalAlign=middle;spacing=10;" value="Regra 2:&#xa;QUANDO o robô chegar a um local de armazenamento,&#xa;ENTÃO o operador do estoque deve disponibilizar os recursos para o robô" vertex="1">
+          <mxGeometry height="100" width="300" x="40" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s_r1" edge="1" parent="1" source="story" target="rule1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s_r2" edge="1" parent="1" source="story" target="rule2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ex1_1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacing=10;" value="Exemplo 1.1: Notificação para separação imediata&#xa;&#xa;Dado que o agente solicitante faz um pedido de recurso&#xa;E o sistema designa o robô para a tarefa&#xa;Quando o robô se desloca até o local de armazenamento no estoque&#xa;Então o sistema envia a especificação precisa dos recursos solicitados&#xa;E o operador do estoque inicia a separação antecipada de pedidos" vertex="1">
+          <mxGeometry height="130" width="460" x="-210" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="ex1_2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacing=10;" value="Exemplo 1.2: Notificação de tarefas paralelas em estoques diferentes&#xa;&#xa;Dado que múltiplos itens são necessários de diferentes estoques&#xa;E múltiplos robôs são designados para tarefas paralelas de coleta&#xa;Quando os robôs iniciam o deslocamento&#xa;Então o sistema envia a especificação para cada estoque respectivo&#xa;E os operadores do estoque preparam a separação antecipada simultaneamente" vertex="1">
+          <mxGeometry height="130" width="460" x="320" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="q1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=center;verticalAlign=middle;spacing=10;" value="Questão 1:&#xa;QUANDO o sistema enviar a especificação para o estoque, ENTÃO como o operador do estoque confirma na interface que visualizou o pedido?" vertex="1">
+          <mxGeometry height="80" width="460" x="490" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r1_x1" edge="1" parent="1" source="rule1" target="ex1_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r1_x2" edge="1" parent="1" source="rule1" target="ex1_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r1_q1" edge="1" parent="1" source="rule1" target="q1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ex2_1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacing=10;" value="Exemplo 2.1: Coleta rápida com separação concluída&#xa;&#xa;Dado que o operador do estoque realizou a separação antecipada de pedidos&#xa;E os recursos estão prontos&#xa;Quando o robô chega a um local de armazenamento&#xa;Então o operador do estoque disponibiliza os recursos solicitados para o robô&#xa;E o robô começa a fase de entrega" vertex="1">
+          <mxGeometry height="130" width="460" x="380" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="ex2_2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacing=10;" value="Exemplo 2.2: Espera pela coleta dos recursos&#xa;&#xa;Dado que o operador do estoque ainda está realizando a separação antecipada de pedidos&#xa;Quando o robô chega a um local de armazenamento&#xa;Então o robô aguarda até que os recursos sejam coletados&#xa;E o operador do estoque disponibiliza os recursos assim que finalizado" vertex="1">
+          <mxGeometry height="130" width="460" x="460" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="q2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=center;verticalAlign=middle;spacing=10;" value="Questão 2:&#xa;QUANDO o robô estiver aguardando a coleta dos recursos pelo operador do estoque, ENTÃO existe um tempo máximo de espera antes de acionar um alerta para o gerente do setor?" vertex="1">
+          <mxGeometry height="80" width="460" x="70" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r2_x1" edge="1" parent="1" source="rule2" target="ex2_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r2_x2" edge="1" parent="1" source="rule2" target="ex2_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r2_q1" edge="1" parent="1" source="rule2" target="q2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

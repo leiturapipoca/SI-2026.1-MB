@@ -1,0 +1,61 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="jzCJSJcC4WB0aObXndxn" name="Página-1">
+    <mxGraphModel dx="1962" dy="453" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="story" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=center;verticalAlign=middle;" value="STORY:&lt;br&gt;Eu, como sistema de gerenciamento,&lt;br&gt;quero alocar espaco dinamicamente&lt;br&gt;para evitar problemas de falta de espaco em pontos de controle" vertex="1">
+          <mxGeometry height="100" width="220" x="20" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="rule1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=center;verticalAlign=middle;" value="RULE 1:&lt;br&gt;QUANDO um robo inicia o retorno na fase de entrega,&lt;br&gt;ENTAO o sistema deve reservar um espaco em um ponto de controle com vagas" vertex="1">
+          <mxGeometry height="100" width="260" x="240" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="rule2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=center;verticalAlign=middle;" value="RULE 2:&lt;br&gt;QUANDO o recurso for retirado do ponto de controle por outro robo,&lt;br&gt;ENTAO o sistema deve liberar o espaco alocado" vertex="1">
+          <mxGeometry height="100" width="260" x="320" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s_r1" edge="1" parent="1" source="story" target="rule1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_s_r2" edge="1" parent="1" source="story" target="rule2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ex1_1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=10;spacingTop=10;spacingRight=10;" value="Exemplo 1.1: Reserva de espaco bem sucedida&lt;br&gt;&lt;br&gt;Dado que o ponto de controle possui espaço livre&lt;br&gt;Quando o robô precisa retornar o recurso&lt;br&gt;Então o sistema reserva um espaço no ponto de controle&lt;br&gt;E direciona o robo para o respectivo ponto" vertex="1">
+          <mxGeometry height="130" width="380" x="-20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="ex1_2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=10;spacingTop=10;spacingRight=10;" value="Exemplo 1.2: Redirecionamento por falta de espaco&lt;br&gt;&lt;br&gt;Dado que o ponto de controle mais proximo esta lotado&lt;br&gt;E um ponto de controle alternativo possui espaco livre&lt;br&gt;Quando o robo precisa retornar o recurso&lt;br&gt;Então o sistema reserva um espaco no ponto de controle alternativo&lt;br&gt;E direciona o robo para este ponto alternativo" vertex="1">
+          <mxGeometry height="130" width="380" x="410" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="q1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=center;verticalAlign=middle;" value="Questão 1:&lt;br&gt;QUANDO todos os pontos de controle estiverem sem espaco livre, ENTAO qual deve ser o comportamento do robo que precisa retornar?" vertex="1">
+          <mxGeometry height="80" width="380" x="540" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r1_x1" edge="1" parent="1" source="rule1" target="ex1_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r1_x2" edge="1" parent="1" source="rule1" target="ex1_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r1_q1" edge="1" parent="1" source="rule1" target="q1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ex2_1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=10;spacingTop=10;spacingRight=10;" value="Exemplo 2.1: Liberacao do espaco apos transferencia&lt;br&gt;&lt;br&gt;Dado que o recurso esta depositado no ponto de controle&lt;br&gt;Quando o robo secundario retira o recurso para continuar a entrega&lt;br&gt;Então o sistema libera o espaco no ponto de controle" vertex="1">
+          <mxGeometry height="130" width="380" x="660" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="ex2_2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=10;spacingTop=10;spacingRight=10;" value="Exemplo 2.2: Liberacao por falha de chegada&lt;br&gt;&lt;br&gt;Dado que o sistema reservou um espaco no ponto de controle para um robo&lt;br&gt;Quando o robo falha ao retornar e emite um alerta&lt;br&gt;Então o sistema cancela a reserva de espaco no ponto de controle" vertex="1">
+          <mxGeometry height="130" width="380" x="660" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="q2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=center;verticalAlign=middle;" value="Questão 2:&lt;br&gt;QUANDO o robo secundario falhar ao coletar o recurso no ponto de controle, ENTAO por quanto tempo o espaco deve permanecer alocado pelo sistema?" vertex="1">
+          <mxGeometry height="80" width="380" x="660" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r2_x1" edge="1" parent="1" source="rule2" target="ex2_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r2_x2" edge="1" parent="1" source="rule2" target="ex2_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r2_q1" edge="1" parent="1" source="rule2" target="q2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
